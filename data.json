@@ -1,0 +1,257 @@
+{
+  "yayasan": {
+    "nama": "Yayasan KMTC",
+    "alamat": {
+      "jalan": "Jl. Melati Raya No. 45",
+      "kelurahan": "Rawa Buntu",
+      "kecamatan": "Serpong",
+      "kota": "Kota Tangerang Selatan",
+      "provinsi": "Banten",
+      "kode_pos": "15318"
+    },
+    "tahun_berdiri": 2013,
+    "kekayaan_awal_idr": 25000000,
+    "rekening_resmi": {
+      "bank": "Bank Syariah Indonesia (BSI)",
+      "nomor": "7054384909",
+      "atas_nama": "Yayasan Keluarga Muslim The Castilla"
+    },
+    "legalitas": [
+      {
+        "dokumen": "Akte Notaris",
+        "nomor": "No.36 Tahun 2013",
+        "penerbit_notaris": "Notaris Irma Bonita, SH",
+        "status": "Aktif",
+        "keterangan": "Data sementara"
+      },
+      {
+        "dokumen": "Akte Wakaf",
+        "nomor": "W2/399/01/2014",
+        "penerbit_notaris": "-",
+        "status": "Aktif",
+        "keterangan": "Data sementara"
+      },
+      {
+        "dokumen": "Izin Dinas Sosial",
+        "nomor": "460/361-06/Banjamsos/II/2015",
+        "penerbit_notaris": "Dinas Sosial",
+        "status": "Aktif",
+        "keterangan": "Data sementara"
+      }
+    ]
+  },
+  "struktur_organisasi": [
+    {
+      "id": "ORG-001",
+      "organ": "Pembina",
+      "jabatan": "Ketua Dewan Pembina",
+      "nama": "Aris Prasetyo",
+      "tugas_utama": "Kebijakan umum & pengawasan tertinggi yayasan"
+    },
+    {
+      "id": "ORG-002",
+      "organ": "Pembina",
+      "jabatan": "Anggota Pembina",
+      "nama": "H. Syafrizal",
+      "tugas_utama": "Rapat & evaluasi tahunan Pembina"
+    },
+    {
+      "id": "ORG-003",
+      "organ": "Pembina",
+      "jabatan": "Anggota Pembina",
+      "nama": "Adi Gunawan",
+      "tugas_utama": "Rapat & evaluasi tahunan Pembina"
+    },
+    {
+      "id": "ORG-004",
+      "organ": "Pengurus",
+      "jabatan": "Plt. Ketua Yayasan KMTC",
+      "nama": "Lukmanul Hakim",
+      "tugas_utama": "Memimpin operasional harian yayasan"
+    },
+    {
+      "id": "ORG-005",
+      "organ": "Pengurus",
+      "jabatan": "Wakil Ketua Yayasan KMTC",
+      "nama": "Eko Prasetyo",
+      "tugas_utama": "Mendampingi Ketua dalam operasional yayasan"
+    },
+    {
+      "id": "ORG-006",
+      "organ": "Pengurus",
+      "jabatan": "Sekretaris",
+      "nama": "Gema Pramugia Rachmat",
+      "tugas_utama": "Administrasi, surat-menyurat, dan pendataan"
+    },
+    {
+      "id": "ORG-007",
+      "organ": "Pengurus",
+      "jabatan": "Bendahara Umum",
+      "nama": "Eko Pujiyanto",
+      "tugas_utama": "Pengelolaan kas, donasi, dan laporan keuangan"
+    },
+    {
+      "id": "ORG-008",
+      "organ": "Pengurus",
+      "jabatan": "Staf Bendahara",
+      "nama": "Nuryanti",
+      "tugas_utama": "Membantu pembukuan dan administrasi keuangan"
+    },
+    {
+      "id": "ORG-009",
+      "organ": "Divisi",
+      "jabatan": "Div. Pengasuhan Pendidikan",
+      "nama": "Ust. Akhmad Nuryasin",
+      "tugas_utama": "Pengasuhan dan kegiatan pendidikan anak asuh"
+    },
+    {
+      "id": "ORG-010",
+      "organ": "Divisi",
+      "jabatan": "Div. Harian dan Pendampingan",
+      "nama": "Ust. Kiki Taofiqirrohman",
+      "tugas_utama": "Operasional harian dan pendampingan anak asuh"
+    }
+  ],
+  "anak_asuh": [
+    {
+      "id": "YCH-001",
+      "nama_lengkap": "Raka Pratama",
+      "jenis_kelamin": "L",
+      "usia": 5,
+      "asal_daerah": "Serpong, Tangerang Selatan, Banten",
+      "jenjang_sekolah": "PAUD / TK",
+      "kelas_semester": null,
+      "status_sosial": "Yatim",
+      "keterangan_status": "Ayah wafat",
+      "status_tinggal": "Non-Mukim",
+      "keterangan_tinggal": "Bersama ibu",
+      "kebutuhan_utama": "Gizi, perlengkapan sekolah, santunan bulanan"
+    },
+    {
+      "id": "YCH-002",
+      "nama_lengkap": "Aisyah Putri",
+      "jenis_kelamin": "P",
+      "usia": 7,
+      "asal_daerah": "Pandeglang, Banten",
+      "jenjang_sekolah": "SD",
+      "kelas_semester": "Kelas 1",
+      "status_sosial": "Yatim Piatu",
+      "keterangan_status": null,
+      "status_tinggal": "Mukim",
+      "keterangan_tinggal": "Asrama",
+      "kebutuhan_utama": "Pengasuhan penuh, seragam & buku SD"
+    },
+    {
+      "id": "YCH-003",
+      "nama_lengkap": "Dimas Saputra",
+      "jenis_kelamin": "L",
+      "usia": 9,
+      "asal_daerah": "Ciputat, Tangerang Selatan, Banten",
+      "jenjang_sekolah": "SD",
+      "kelas_semester": "Kelas 3",
+      "status_sosial": "Fakir Miskin / Dhuafa",
+      "keterangan_status": null,
+      "status_tinggal": "Non-Mukim",
+      "keterangan_tinggal": null,
+      "kebutuhan_utama": "Bantuan SPP, alat tulis, paket sembako keluarga"
+    },
+    {
+      "id": "YCH-004",
+      "nama_lengkap": "Nadia Rahma",
+      "jenis_kelamin": "P",
+      "usia": 11,
+      "asal_daerah": "Bogor, Jawa Barat",
+      "jenjang_sekolah": "SD",
+      "kelas_semester": "Kelas 5",
+      "status_sosial": "Piatu",
+      "keterangan_status": "Ibu wafat",
+      "status_tinggal": "Non-Mukim",
+      "keterangan_tinggal": "Bersama ayah",
+      "kebutuhan_utama": "Bimbingan belajar & beasiswa pendidikan"
+    },
+    {
+      "id": "YCH-005",
+      "nama_lengkap": "Fauzan Hakim",
+      "jenis_kelamin": "L",
+      "usia": 13,
+      "asal_daerah": "Lebak, Banten",
+      "jenjang_sekolah": "SMP",
+      "kelas_semester": "Kelas 7",
+      "status_sosial": "Yatim",
+      "keterangan_status": "Ayah wafat",
+      "status_tinggal": "Mukim",
+      "keterangan_tinggal": "Asrama",
+      "kebutuhan_utama": "Pengasuhan penuh, biaya transportasi & buku"
+    },
+    {
+      "id": "YCH-006",
+      "nama_lengkap": "Siti Nurhaliza",
+      "jenis_kelamin": "P",
+      "usia": 14,
+      "asal_daerah": "Cianjur, Jawa Barat",
+      "jenjang_sekolah": "SMP",
+      "kelas_semester": "Kelas 8",
+      "status_sosial": "Yatim Piatu",
+      "keterangan_status": null,
+      "status_tinggal": "Mukim",
+      "keterangan_tinggal": "Asrama",
+      "kebutuhan_utama": "Pengasuhan penuh & les bahasa Inggris"
+    },
+    {
+      "id": "YCH-007",
+      "nama_lengkap": "Bagas Adi Nugroho",
+      "jenis_kelamin": "L",
+      "usia": 16,
+      "asal_daerah": "Pamulang, Tangerang Selatan, Banten",
+      "jenjang_sekolah": "SMA",
+      "kelas_semester": "Kelas 10",
+      "status_sosial": "Fakir Miskin / Dhuafa",
+      "keterangan_status": null,
+      "status_tinggal": "Non-Mukim",
+      "keterangan_tinggal": null,
+      "kebutuhan_utama": "Beasiswa sekolah & uang saku"
+    },
+    {
+      "id": "YCH-008",
+      "nama_lengkap": "Zahra Maulida",
+      "jenis_kelamin": "P",
+      "usia": 17,
+      "asal_daerah": "Garut, Jawa Barat",
+      "jenjang_sekolah": "SMK",
+      "kelas_semester": "Kelas 11",
+      "status_sosial": "Yatim",
+      "keterangan_status": "Ayah wafat",
+      "status_tinggal": "Mukim",
+      "keterangan_tinggal": "Asrama",
+      "kebutuhan_utama": "Biaya praktik kejuruan & persiapan PKL"
+    },
+    {
+      "id": "YCH-009",
+      "nama_lengkap": "Rizky Ramadhan",
+      "jenis_kelamin": "L",
+      "usia": 18,
+      "asal_daerah": "Lampung Selatan, Lampung",
+      "jenjang_sekolah": "SMK",
+      "kelas_semester": "Kelas 12",
+      "status_sosial": "Yatim Piatu",
+      "keterangan_status": null,
+      "status_tinggal": "Mukim",
+      "keterangan_tinggal": "Asrama",
+      "kebutuhan_utama": "Pelatihan kemandirian kerja pasca-lulus"
+    },
+    {
+      "id": "YCH-010",
+      "nama_lengkap": "Intan Permata",
+      "jenis_kelamin": "P",
+      "usia": 19,
+      "asal_daerah": "Brebes, Jawa Tengah",
+      "jenjang_sekolah": "Mahasiswa",
+      "kelas_semester": "Sem. 1",
+      "status_sosial": "Fakir Miskin / Dhuafa",
+      "keterangan_status": null,
+      "status_tinggal": "Non-Mukim",
+      "keterangan_tinggal": null,
+      "kebutuhan_utama": "Bantuan UKT & laptop belajar"
+    }
+  ]
+}

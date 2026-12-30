@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Yayasan</title>
+<style>
+  body{font-family:system-ui,sans-serif;margin:0;padding:16px;background:#f4f6f8;color:#222}
+  h1,h2{margin:8px 0;color:#0f5132}
+  .card{background:#fff;padding:14px;border-radius:10px;margin-bottom:14px;box-shadow:0 1px 4px rgba(0,0,0,.08);overflow-x:auto}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{padding:8px;border-bottom:1px solid #e5e7eb;text-align:left;vertical-align:top}
+  th{background:#e8f5e9;color:#0f5132}
+</style>
+</head>
+<body>
+<div id="app">Memuat data...</div>
+<script>
+fetch('data.json').then(r=>r.json()).then(d=>{
+  const y=d.yayasan, a=y.alamat;
+  let h=`<div class="card"><h1>${y.nama}</h1>
+    <p>${a.jalan}, ${a.kelurahan}, ${a.kecamatan}, ${a.kota}, ${a.provinsi} ${a.kode_pos}<br>
+    <b>Berdiri:</b> ${y.tahun_berdiri} | <b>Rekening:</b> ${y.rekening_resmi.bank} ${y.rekening_resmi.nomor}</p></div>`;
+  h+=`<div class="card"><h2>Aspek Legalitas</h2><table><tr><th>Dokumen</th><th>Nomor</th><th>Penerbit</th><th>Status</th></tr>`+
+    y.legalitas.map(l=>`<tr><td>${l.dokumen}</td><td>${l.nomor}</td><td>${l.penerbit_notaris}</td><td>${l.status}</td></tr>`).join('')+`</table></div>`;
+  h+=`<div class="card"><h2>Struktur Organisasi</h2><table><tr><th>Organ</th><th>Jabatan</th><th>Nama</th><th>Tugas Utama</th></tr>`+
+    d.struktur_organisasi.map(o=>`<tr><td>${o.organ}</td><td>${o.jabatan}</td><td>${o.nama}</td><td>${o.tugas_utama}</td></tr>`).join('')+`</table></div>`;
+  h+=`<div class="card"><h2>Profiling Anak Asuh (${d.anak_asuh.length})</h2><table><tr><th>ID</th><th>Nama</th><th>L/P</th><th>Usia</th><th>Asal Daerah</th><th>Sekolah</th><th>Status</th><th>Tinggal</th></tr>`+
+    d.anak_asuh.map(c=>`<tr><td>${c.id}</td><td>${c.nama_lengkap}</td><td>${c.jenis_kelamin}</td><td>${c.usia} thn</td><td>${c.asal_daerah||'-'}</td><td>${c.jenjang_sekolah}${c.kelas_semester?' ('+c.kelas_semester+')':''}</td><td>${c.status_sosial}</td><td>${c.status_tinggal}</td></tr>`).join('')+`</table></div>`;
+  document.getElementById('app').innerHTML=h;
+}).catch(e=>document.getElementById('app').innerText='Gagal memuat data.json: '+e);
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+.env
+*.bak
+*.bak_*
+uploads/*
+storage/*
+!uploads/.gitkeep
+!storage/.gitkeep
