@@ -158,7 +158,7 @@ $lblMap = [
 ];
 $lbl = $lblMap[$langAktif];
 ?>
-<thead><tr><th><?= $lbl['id'] ?></th><th><?= $lbl['jenis'] ?></th><th><?= $lbl['ket'] ?></th><th><?= $lbl['nominal'] ?></th><th><?= $lbl['tanggal'] ?></th><th><?= $lbl['status'] ?></th></tr></thead>
+<thead><tr><th><?= $lbl['id'] ?></th><th><?= $lbl['jenis'] ?></th><th><?= $lbl['ket'] ?></th><th><?= $lbl['nominal'] ?></th><th><?= $lbl['tanggal'] ?></th></tr></thead>
 <tbody>
 <?php
 $rekap = [];
@@ -194,7 +194,7 @@ foreach (($_SESSION['distributions'] ?? []) as $pn) {
 usort($rekap, fn($a, $b) => strcmp($b['tanggal'], $a['tanggal']));
 foreach ($rekap as $row):
 ?>
-<tr><td style="white-space:nowrap"><?= e($row['id']) ?></td><td><?= e($row['jenis']) ?><div style="margin-top:4px"><span class="badge <?= $row['cls'] ?>" style="font-size:11px;white-space:nowrap"><?= e($row['status']) ?></span></div></td><td><?= e($row['ket']) ?></td><td style="white-space:nowrap"><?= rupiah($row['nominal']) ?></td><td style="white-space:nowrap"><?= e($row['tanggal']) ?></td><td style="white-space:nowrap"><span class="badge <?= $row['cls'] ?>"><?= e($row['status']) ?></span></td></tr>
+<tr><td style="white-space:nowrap"><?= e($row['id']) ?></td><td><?= e($row['jenis']) ?><div style="margin-top:4px"><span class="badge <?= $row['cls'] ?>" style="font-size:11px;white-space:nowrap"><?= e($row['status']) ?></span></div></td><td><?= e($row['ket']) ?></td><td style="white-space:nowrap"><?= rupiah($row['nominal']) ?></td><td style="white-space:nowrap"><?= e($row['tanggal']) ?></td></tr>
 <?php endforeach; ?>
 </tbody>
 </table></div></section>

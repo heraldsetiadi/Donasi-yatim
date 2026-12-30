@@ -1,142 +1,257 @@
-[
-  {
-    "id": "YCH-001",
-    "nama_lengkap": "Ahmad Al Daffa",
-    "jenis_kelamin": "L",
-    "usia": 14,
-    "asal_daerah": "Tanjung Jabung Barat",
-    "jenjang_sekolah": "SD",
-    "kelas_semester": "Masih Sekolah (Lanjutan SD)",
-    "status_sosial": "Yatim / Dhuafa",
-    "keterangan_status": null,
-    "status_tinggal": "Mukim",
-    "keterangan_tinggal": "Asrama",
-    "kebutuhan_utama": "Pendidikan & kelengkapan administrasi (Raport)"
+{
+  "yayasan": {
+    "nama": "Yayasan KMTC",
+    "alamat": {
+      "jalan": "Jl. Melati Raya No. 45",
+      "kelurahan": "Rawa Buntu",
+      "kecamatan": "Serpong",
+      "kota": "Kota Tangerang Selatan",
+      "provinsi": "Banten",
+      "kode_pos": "15318"
+    },
+    "tahun_berdiri": 2013,
+    "kekayaan_awal_idr": 25000000,
+    "rekening_resmi": {
+      "bank": "Bank Syariah Indonesia (BSI)",
+      "nomor": "7054384909",
+      "atas_nama": "Yayasan Keluarga Muslim The Castilla"
+    },
+    "legalitas": [
+      {
+        "dokumen": "Akte Notaris",
+        "nomor": "No.36 Tahun 2013",
+        "penerbit_notaris": "Notaris Irma Bonita, SH",
+        "status": "Aktif",
+        "keterangan": "Data sementara"
+      },
+      {
+        "dokumen": "Akte Wakaf",
+        "nomor": "W2/399/01/2014",
+        "penerbit_notaris": "-",
+        "status": "Aktif",
+        "keterangan": "Data sementara"
+      },
+      {
+        "dokumen": "Izin Dinas Sosial",
+        "nomor": "460/361-06/Banjamsos/II/2015",
+        "penerbit_notaris": "Dinas Sosial",
+        "status": "Aktif",
+        "keterangan": "Data sementara"
+      }
+    ]
   },
-  {
-    "id": "YCH-002",
-    "nama_lengkap": "M. Taupik Akbar",
-    "jenis_kelamin": "L",
-    "usia": 12,
-    "asal_daerah": "Pandeglang",
-    "jenjang_sekolah": "Belum Ada Ijazah",
-    "kelas_semester": "-",
-    "status_sosial": "Yatim / Dhuafa",
-    "keterangan_status": null,
-    "status_tinggal": "Mukim",
-    "keterangan_tinggal": "Asrama",
-    "kebutuhan_utama": "Pendidikan dasar & kelengkapan dokumen"
-  },
-  {
-    "id": "YCH-003",
-    "nama_lengkap": "Muh Ashari",
-    "jenis_kelamin": "L",
-    "usia": 14,
-    "asal_daerah": "Jengeng Raya",
-    "jenjang_sekolah": "SD",
-    "kelas_semester": "Masih Sekolah (Lanjutan SD)",
-    "status_sosial": "Yatim / Dhuafa",
-    "keterangan_status": null,
-    "status_tinggal": "Mukim",
-    "keterangan_tinggal": "Asrama",
-    "kebutuhan_utama": "Pendidikan & kelengkapan administrasi (SKM/SKTM)"
-  },
-  {
-    "id": "YCH-004",
-    "nama_lengkap": "Akbar",
-    "jenis_kelamin": "L",
-    "usia": 19,
-    "asal_daerah": "Tapango",
-    "jenjang_sekolah": "Paket B",
-    "kelas_semester": "Masih Sekolah (Lanjutan Paket B)",
-    "status_sosial": "Yatim / Dhuafa",
-    "keterangan_status": null,
-    "status_tinggal": "Mukim",
-    "keterangan_tinggal": "Asrama",
-    "kebutuhan_utama": "Pendidikan Paket B & kemandirian"
-  },
-  {
-    "id": "YCH-005",
-    "nama_lengkap": "Rahmat Azhar",
-    "jenis_kelamin": "L",
-    "usia": 12,
-    "asal_daerah": "Mamuju Utara",
-    "jenjang_sekolah": "SD (SKL)",
-    "kelas_semester": "Lulus SD (SKL)",
-    "status_sosial": "Yatim / Dhuafa",
-    "keterangan_status": null,
-    "status_tinggal": "Mukim",
-    "keterangan_tinggal": "Asrama",
-    "kebutuhan_utama": "Biaya pendidikan lanjutan & kebutuhan asrama"
-  },
-  {
-    "id": "YCH-006",
-    "nama_lengkap": "Aldi Firanzah",
-    "jenis_kelamin": "L",
-    "usia": 15,
-    "asal_daerah": "Tikke",
-    "jenjang_sekolah": "SD",
-    "kelas_semester": "Masih Sekolah",
-    "status_sosial": "Yatim / Dhuafa",
-    "keterangan_status": null,
-    "status_tinggal": "Mukim",
-    "keterangan_tinggal": "Asrama",
-    "kebutuhan_utama": "Pendidikan lanjutan & perlengkapan sekolah"
-  },
-  {
-    "id": "YCH-007",
-    "nama_lengkap": "Dimas Rizki Dzikrulloh",
-    "jenis_kelamin": "L",
-    "usia": 16,
-    "asal_daerah": "Tangerang",
-    "jenjang_sekolah": "MI",
-    "kelas_semester": "Masih Sekolah",
-    "status_sosial": "Yatim / Dhuafa",
-    "keterangan_status": null,
-    "status_tinggal": "Mukim",
-    "keterangan_tinggal": "Asrama",
-    "kebutuhan_utama": "Pendidikan lanjutan & perlengkapan sekolah"
-  },
-  {
-    "id": "YCH-008",
-    "nama_lengkap": "M. Ibrahim",
-    "jenis_kelamin": "L",
-    "usia": 16,
-    "asal_daerah": "Pandeglang",
-    "jenjang_sekolah": "MI",
-    "kelas_semester": "Masih Sekolah",
-    "status_sosial": "Yatim / Dhuafa",
-    "keterangan_status": null,
-    "status_tinggal": "Mukim",
-    "keterangan_tinggal": "Asrama",
-    "kebutuhan_utama": "Pendidikan lanjutan & kebutuhan asrama"
-  },
-  {
-    "id": "YCH-009",
-    "nama_lengkap": "Muhammad Nur Rohman",
-    "jenis_kelamin": "L",
-    "usia": 13,
-    "asal_daerah": "Jakarta",
-    "jenjang_sekolah": "Belum Tercatat",
-    "kelas_semester": "-",
-    "status_sosial": "Yatim / Dhuafa",
-    "keterangan_status": null,
-    "status_tinggal": "Mukim",
-    "keterangan_tinggal": "Asrama",
-    "kebutuhan_utama": "Verifikasi ijazah & dukungan pendidikan"
-  },
-  {
-    "id": "YCH-010",
-    "nama_lengkap": "Muh Fauzan",
-    "jenis_kelamin": "L",
-    "usia": 18,
-    "asal_daerah": "Tikke",
-    "jenjang_sekolah": "Paket C",
-    "kelas_semester": "Lulus Paket C",
-    "status_sosial": "Yatim / Dhuafa",
-    "keterangan_status": null,
-    "status_tinggal": "Mukim",
-    "keterangan_tinggal": "Asrama",
-    "kebutuhan_utama": "Pendidikan Paket C & pelatihan kemandirian"
-  }
-]
+  "struktur_organisasi": [
+    {
+      "id": "ORG-001",
+      "organ": "Pembina",
+      "jabatan": "Ketua Dewan Pembina",
+      "nama": "Aris Prasetyo",
+      "tugas_utama": "Kebijakan umum & pengawasan tertinggi yayasan"
+    },
+    {
+      "id": "ORG-002",
+      "organ": "Pembina",
+      "jabatan": "Anggota Pembina",
+      "nama": "H. Syafrizal",
+      "tugas_utama": "Rapat & evaluasi tahunan Pembina"
+    },
+    {
+      "id": "ORG-003",
+      "organ": "Pembina",
+      "jabatan": "Anggota Pembina",
+      "nama": "Adi Gunawan",
+      "tugas_utama": "Rapat & evaluasi tahunan Pembina"
+    },
+    {
+      "id": "ORG-004",
+      "organ": "Pengurus",
+      "jabatan": "Plt. Ketua Yayasan KMTC",
+      "nama": "Lukmanul Hakim",
+      "tugas_utama": "Memimpin operasional harian yayasan"
+    },
+    {
+      "id": "ORG-005",
+      "organ": "Pengurus",
+      "jabatan": "Wakil Ketua Yayasan KMTC",
+      "nama": "Eko Prasetyo",
+      "tugas_utama": "Mendampingi Ketua dalam operasional yayasan"
+    },
+    {
+      "id": "ORG-006",
+      "organ": "Pengurus",
+      "jabatan": "Sekretaris",
+      "nama": "Gema Pramugia Rachmat",
+      "tugas_utama": "Administrasi, surat-menyurat, dan pendataan"
+    },
+    {
+      "id": "ORG-007",
+      "organ": "Pengurus",
+      "jabatan": "Bendahara Umum",
+      "nama": "Eko Pujiyanto",
+      "tugas_utama": "Pengelolaan kas, donasi, dan laporan keuangan"
+    },
+    {
+      "id": "ORG-008",
+      "organ": "Pengurus",
+      "jabatan": "Staf Bendahara",
+      "nama": "Nuryanti",
+      "tugas_utama": "Membantu pembukuan dan administrasi keuangan"
+    },
+    {
+      "id": "ORG-009",
+      "organ": "Divisi",
+      "jabatan": "Div. Pengasuhan Pendidikan",
+      "nama": "Ust. Akhmad Nuryasin",
+      "tugas_utama": "Pengasuhan dan kegiatan pendidikan anak asuh"
+    },
+    {
+      "id": "ORG-010",
+      "organ": "Divisi",
+      "jabatan": "Div. Harian dan Pendampingan",
+      "nama": "Ust. Kiki Taofiqirrohman",
+      "tugas_utama": "Operasional harian dan pendampingan anak asuh"
+    }
+  ],
+  "anak_asuh": [
+    {
+      "id": "YCH-001",
+      "nama_lengkap": "Ahmad Al Daffa",
+      "jenis_kelamin": "L",
+      "usia": 14,
+      "asal_daerah": "Tanjung Jabung Barat",
+      "jenjang_sekolah": "SD",
+      "kelas_semester": "Masih Sekolah (Lanjutan SD)",
+      "status_sosial": "Yatim / Dhuafa",
+      "keterangan_status": null,
+      "status_tinggal": "Mukim",
+      "keterangan_tinggal": "Asrama",
+      "kebutuhan_utama": "Pendidikan & kelengkapan administrasi (Raport)"
+    },
+    {
+      "id": "YCH-002",
+      "nama_lengkap": "M. Taupik Akbar",
+      "jenis_kelamin": "L",
+      "usia": 12,
+      "asal_daerah": "Pandeglang",
+      "jenjang_sekolah": "Belum Ada Ijazah",
+      "kelas_semester": "-",
+      "status_sosial": "Yatim / Dhuafa",
+      "keterangan_status": null,
+      "status_tinggal": "Mukim",
+      "keterangan_tinggal": "Asrama",
+      "kebutuhan_utama": "Pendidikan dasar & kelengkapan dokumen"
+    },
+    {
+      "id": "YCH-003",
+      "nama_lengkap": "Muh Ashari",
+      "jenis_kelamin": "L",
+      "usia": 14,
+      "asal_daerah": "Jengeng Raya",
+      "jenjang_sekolah": "SD",
+      "kelas_semester": "Masih Sekolah (Lanjutan SD)",
+      "status_sosial": "Yatim / Dhuafa",
+      "keterangan_status": null,
+      "status_tinggal": "Mukim",
+      "keterangan_tinggal": "Asrama",
+      "kebutuhan_utama": "Pendidikan & kelengkapan administrasi (SKM/SKTM)"
+    },
+    {
+      "id": "YCH-004",
+      "nama_lengkap": "Akbar",
+      "jenis_kelamin": "L",
+      "usia": 19,
+      "asal_daerah": "Tapango",
+      "jenjang_sekolah": "Paket B",
+      "kelas_semester": "Masih Sekolah (Lanjutan Paket B)",
+      "status_sosial": "Yatim / Dhuafa",
+      "keterangan_status": null,
+      "status_tinggal": "Mukim",
+      "keterangan_tinggal": "Asrama",
+      "kebutuhan_utama": "Pendidikan Paket B & kemandirian"
+    },
+    {
+      "id": "YCH-005",
+      "nama_lengkap": "Rahmat Azhar",
+      "jenis_kelamin": "L",
+      "usia": 12,
+      "asal_daerah": "Mamuju Utara",
+      "jenjang_sekolah": "SD (SKL)",
+      "kelas_semester": "Lulus SD (SKL)",
+      "status_sosial": "Yatim / Dhuafa",
+      "keterangan_status": null,
+      "status_tinggal": "Mukim",
+      "keterangan_tinggal": "Asrama",
+      "kebutuhan_utama": "Biaya pendidikan lanjutan & kebutuhan asrama"
+    },
+    {
+      "id": "YCH-006",
+      "nama_lengkap": "Aldi Firanzah",
+      "jenis_kelamin": "L",
+      "usia": 15,
+      "asal_daerah": "Tikke",
+      "jenjang_sekolah": "SD",
+      "kelas_semester": "Masih Sekolah",
+      "status_sosial": "Yatim / Dhuafa",
+      "keterangan_status": null,
+      "status_tinggal": "Mukim",
+      "keterangan_tinggal": "Asrama",
+      "kebutuhan_utama": "Pendidikan lanjutan & perlengkapan sekolah"
+    },
+    {
+      "id": "YCH-007",
+      "nama_lengkap": "Dimas Rizki Dzikrulloh",
+      "jenis_kelamin": "L",
+      "usia": 16,
+      "asal_daerah": "Tangerang",
+      "jenjang_sekolah": "MI",
+      "kelas_semester": "Masih Sekolah",
+      "status_sosial": "Yatim / Dhuafa",
+      "keterangan_status": null,
+      "status_tinggal": "Mukim",
+      "keterangan_tinggal": "Asrama",
+      "kebutuhan_utama": "Pendidikan lanjutan & perlengkapan sekolah"
+    },
+    {
+      "id": "YCH-008",
+      "nama_lengkap": "M. Ibrahim",
+      "jenis_kelamin": "L",
+      "usia": 16,
+      "asal_daerah": "Pandeglang",
+      "jenjang_sekolah": "MI",
+      "kelas_semester": "Masih Sekolah",
+      "status_sosial": "Yatim / Dhuafa",
+      "keterangan_status": null,
+      "status_tinggal": "Mukim",
+      "keterangan_tinggal": "Asrama",
+      "kebutuhan_utama": "Pendidikan lanjutan & kebutuhan asrama"
+    },
+    {
+      "id": "YCH-009",
+      "nama_lengkap": "Muhammad Nur Rohman",
+      "jenis_kelamin": "L",
+      "usia": 13,
+      "asal_daerah": "Jakarta",
+      "jenjang_sekolah": "Belum Tercatat",
+      "kelas_semester": "-",
+      "status_sosial": "Yatim / Dhuafa",
+      "keterangan_status": null,
+      "status_tinggal": "Mukim",
+      "keterangan_tinggal": "Asrama",
+      "kebutuhan_utama": "Verifikasi ijazah & dukungan pendidikan"
+    },
+    {
+      "id": "YCH-010",
+      "nama_lengkap": "Muh Fauzan",
+      "jenis_kelamin": "L",
+      "usia": 18,
+      "asal_daerah": "Tikke",
+      "jenjang_sekolah": "Paket C",
+      "kelas_semester": "Lulus Paket C",
+      "status_sosial": "Yatim / Dhuafa",
+      "keterangan_status": null,
+      "status_tinggal": "Mukim",
+      "keterangan_tinggal": "Asrama",
+      "kebutuhan_utama": "Pendidikan Paket C & pelatihan kemandirian"
+    }
+  ]
+}
